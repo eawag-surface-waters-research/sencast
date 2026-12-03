@@ -13,8 +13,7 @@ Gons, H.J., Rijkeboer, M., Ruddick, K.G., 2005. Effect of a waveband shift on ch
 Warren, M.A., Simis, S.G.H., Selmes, N., 2021. Complementary water quality observations from high and medium
     resolution Sentinel sensors by aligning chlorophyll-a and turbidity algorithms. Remote Sensing of Environment 265,
     112651.
-Quinten, V., Ruddick, K., Vanhellemont, Q., 2016. Sentinel-2A/MSI and Landsat-8/OLI for high resolution water quality
-    monitoring. Ocean Optics XXIII.
+Vanhellemont, Q., Ruddick, K., 2016. ACOLITE for Sentinel-2: Aquatic applications of MSI imagery. Proceedings of the 2016 ESA Living Planet Symposium, Prague, 9-13 May 2016, ESA SP-740.
 """
 
 import os
